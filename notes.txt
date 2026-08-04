@@ -1,3 +1,8 @@
+type nul > filename - Creates a new empty file in Windows Command Prompt.
+cd path - Changes the current working directory to the specified folder path.
+dir - Lists all files and subdirectories in the current directory (Windows Command Prompt).
+mkdir folder_name - Creates a new directory (folder) with the specified name.
+git clone url - Downloads a remote repository and its full history onto your local machine.
 git config - Sets configuration options like username, email, and preferences.
 git alias - Creates custom shortcuts for frequently used Git commands.
 git init - Initializes a new, empty Git repository in the current directory.
